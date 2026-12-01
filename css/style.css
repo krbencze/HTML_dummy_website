@@ -98,6 +98,17 @@ h1 {
   text-align: center;
 }
 
+.centered-link {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.centered-link img {
+  width: 42px;
+  height: 42px;
+}
+
 /* ==========================================================================
    Helper classes
    ========================================================================== */
